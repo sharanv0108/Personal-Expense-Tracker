@@ -66,7 +66,7 @@ personal-expense-tracker/
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/sharanv0108/Personal-Expense-Tracker
 cd personal-expense-tracker
 npm install
 ```
@@ -117,14 +117,3 @@ LocalStorage limitations:
 - Storage size is limited (often around 5 MB)
 - Clearing site data removes all saved transactions
 - It is not a substitute for a server-side database
-
-## Future Improvements
-
-- Monthly budget limits and spending alerts
-- Category breakdown chart
-- Import transactions from a JSON file
-- Optional cloud sync backend
-
-## License
-
-MIT
