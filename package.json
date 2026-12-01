@@ -1,0 +1,32 @@
+{
+  "name": "personal-expense-tracker",
+  "version": "1.0.0",
+  "description": "A client-side personal expense tracker with LocalStorage persistence, built with HTML, CSS, Bootstrap 5 and Vanilla JavaScript.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/run-vite.mjs",
+    "build": "node scripts/run-vite.mjs build",
+    "preview": "node scripts/run-vite.mjs preview",
+    "test": "node --test tests/transactions.test.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "expense-tracker",
+    "html5",
+    "css3",
+    "bootstrap5",
+    "javascript",
+    "vite",
+    "localstorage"
+  ],
+  "license": "MIT"
+}

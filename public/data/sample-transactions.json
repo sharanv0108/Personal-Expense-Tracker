@@ -1,0 +1,66 @@
+[
+  {
+    "id": "sample-0001-aaaa-bbbb-cccddd111001",
+    "description": "Monthly allowance",
+    "amountPaise": 1500000,
+    "type": "income",
+    "category": "Allowance",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "sample-0002-aaaa-bbbb-cccddd111002",
+    "description": "Freelance website fix",
+    "amountPaise": 450000,
+    "type": "income",
+    "category": "Salary",
+    "date": "2026-03-05"
+  },
+  {
+    "id": "sample-0003-aaaa-bbbb-cccddd111003",
+    "description": "College canteen lunch",
+    "amountPaise": 12000,
+    "type": "expense",
+    "category": "Food",
+    "date": "2026-03-06"
+  },
+  {
+    "id": "sample-0004-aaaa-bbbb-cccddd111004",
+    "description": "City bus ticket",
+    "amountPaise": 4500,
+    "type": "expense",
+    "category": "Travel",
+    "date": "2026-03-07"
+  },
+  {
+    "id": "sample-0005-aaaa-bbbb-cccddd111005",
+    "description": "Programming book",
+    "amountPaise": 59900,
+    "type": "expense",
+    "category": "Education",
+    "date": "2026-03-08"
+  },
+  {
+    "id": "sample-0006-aaaa-bbbb-cccddd111006",
+    "description": "Mobile recharge",
+    "amountPaise": 29900,
+    "type": "expense",
+    "category": "Bills",
+    "date": "2026-03-09"
+  },
+  {
+    "id": "sample-0007-aaaa-bbbb-cccddd111007",
+    "description": "Stationery pack",
+    "amountPaise": 18500,
+    "type": "expense",
+    "category": "Shopping",
+    "date": "2026-03-10"
+  },
+  {
+    "id": "sample-0008-aaaa-bbbb-cccddd111008",
+    "description": "Weekend groceries",
+    "amountPaise": 87500,
+    "type": "expense",
+    "category": "Food",
+    "date": "2026-03-11"
+  }
+]
